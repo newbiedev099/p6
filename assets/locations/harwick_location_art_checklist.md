@@ -1,4 +1,44 @@
-## Legacy checklist entries previously marked complete but not found in the current SCL location index\n\n- [ ] `Kaitlin_Apartment`\n- [ ] `Jennie_Apartment`\n\nNeither key appears in the current `src/shared/locations.md` or `docs/art/locations.md`, and neither has a matching background file. Treat these as legacy/retired candidates, not current art requests, until their intended replacement is confirmed.\n\n---\n\n## Shared-image keys (do not generate a separate image for each key)
+# Harwick Location Art Checklist
+
+A repo-friendly tracker reconciled against P6's `assets/locations/backgrounds/` and the current SCL game source. Exact filename matches are recorded separately from shared-image keys, existing-but-unhooked files, and possible aliases. A checked box means the named file exists; it does not by itself mean the game displays it.
+
+---
+
+## Why Some Generations Fail or Repeat
+
+1. **Notebook Retrieval Misses (Why it says "can't pull prompt")**
+   * The notebook does not load all 317 entries of `locations.md` on every turn; it searches for chunks that match the keywords in your **latest message**.
+   * Short replies like *"Next"*, *"Skip Cleo"*, or *"Do Kaitlin instead"* don't give the retriever enough exact text to lock onto the right section of `locations.md`.
+   * **Fix:** Always include the exact key + subtitle (e.g., `Generate Dani_Apartment (over the laundromat)`) or paste the prompt paragraph directly from `locations.md`.
+
+2. **Active Feature Mode Chips**
+   * Having a specific feature mode chip toggled on in the prompt bar can block the chat from reading Google Drive files or back-end assets.
+   * **Fix:** Keep extra mode chips deselected when running location batches.
+
+3. **Context Drift & Unsynced Trackers (Why rooms repeat)**
+   * New chats do not automatically check your Google Drive tracker unless explicitly told to, and long threads accumulate old room geometry and status notes.
+   * **Fix:** Cap chats at **5–10 rooms**, check off completed keys in this local file as you save them, and paste your next 5–10 unchecked keys into the opener of each fresh chat.
+
+---
+
+## Verified Existing Backgrounds (Exact Key Matches)
+
+These checklist keys have an exact matching image basename in `assets/locations/backgrounds/`:
+- [x] `Christy_Apartment`
+- [x] `Codi_House`
+
+---
+
+## Legacy checklist entries previously marked complete but not found in the current SCL location index
+
+- [ ] `Kaitlin_Apartment`
+- [ ] `Jennie_Apartment`
+
+Neither key appears in the current `src/shared/locations.md` or `docs/art/locations.md`, and neither has a matching background file. Treat these as legacy/retired candidates, not current art requests, until their intended replacement is confirmed.
+
+---
+
+## Shared-image keys (do not generate a separate image for each key)
 
 SCL's `docs/art/locations.md` explicitly marks these keys as reusing another location's image. The current hookup is not uniform, so check the target and `StoryInit` before treating each as game-ready.
 
@@ -13,7 +53,11 @@ These eight keys were removed from the unique-art pending list below. Some still
 
 ---
 
-## Pending Locations (No Exact Filename Match; Unique Art Needed)\n\nThe entries below are current SCL location keys. All 200 appear in `src/shared/locations.md` and have their own entry in `docs/art/locations.md`, where the art status is `none`. They have no exact matching file in P6's backgrounds folder. These are the genuine unique-image candidates from this legacy checklist; confirm any newer asset additions before generating.\n\n(No Exact Filename Match)
+## Pending Locations (No Exact Filename Match; Unique Art Needed)
+
+The entries below are current SCL location keys. All 200 appear in `src/shared/locations.md` and have their own entry in `docs/art/locations.md`, where the art status is `none`. They have no exact matching file in P6's backgrounds folder. These are the genuine unique-image candidates from this legacy checklist; confirm any newer asset additions before generating.
+
+(No Exact Filename Match; Unique Art Needed)\n\nThe entries below are current SCL location keys. All 200 appear in `src/shared/locations.md` and have their own entry in `docs/art/locations.md`, where the art status is `none`. They have no exact matching file in P6's backgrounds folder. These are the genuine unique-image candidates from this legacy checklist; confirm any newer asset additions before generating.\n\n(No Exact Filename Match)
 
 The entries below did not have an exact basename match in `assets/locations/backgrounds/` at the time of this audit. Some may have differently named equivalents; do not assume they are missing without checking the game's location references.
 
@@ -65,7 +109,6 @@ The entries below did not have an exact basename match in `assets/locations/back
 - [ ] `Omega_Phi_Pool`
 - [ ] `Omega_Phi_Solarium`
 - [ ] `Omega_Phi_StudyRoom`
-- [ ] `Sorority_House`
 
 ### Campus Grounds, Admin & Classes
 - [ ] `Admin_Building`
@@ -82,7 +125,6 @@ The entries below did not have an exact basename match in `assets/locations/back
 - [ ] `Brandi_Office`
 - [ ] `Campus_Courtyard`
 - [ ] `Campus_Fountain`
-- [ ] `Campus_Map`
 - [ ] `Campus_Quad`
 - [ ] `Campus_Rooftop`
 - [ ] `Campus_Street`
@@ -93,7 +135,6 @@ The entries below did not have an exact basename match in `assets/locations/back
 - [ ] `Chemistry_Lab`
 - [ ] `Chemistry_Stockroom`
 - [ ] `Classroom`
-- [ ] `class`
 - [ ] `Debate_Room`
 - [ ] `Deans_Office`
 - [ ] `Engineering_Test_Cell`
@@ -134,7 +175,6 @@ The entries below did not have an exact basename match in `assets/locations/back
 - [ ] `Photo_Lab`
 - [ ] `Photo_Studio`
 - [ ] `Psychology_Wing`
-- [ ] `quad`
 - [ ] `Science_Building`
 - [ ] `Security_Office`
 - [ ] `Sensory_Lab`
@@ -151,7 +191,6 @@ The entries below did not have an exact basename match in `assets/locations/back
 - [ ] `Asa_Spa`
 - [ ] `Athletic_Center_Corridor`
 - [ ] `Athletic_Courts`
-- [ ] `athletics`
 - [ ] `Car_Wash`
 - [ ] `Card_Room`
 - [ ] `Cherry_Cab`
@@ -175,7 +214,6 @@ The entries below did not have an exact basename match in `assets/locations/back
 - [ ] `Downtown_Hub`
 - [ ] `Downtown_Main`
 - [ ] `Downtown_Street`
-- [ ] `Downtown_Streets`
 - [ ] `Dry_Cleaner`
 - [ ] `Eight_Bells`
 - [ ] `Eye_Clinic`
@@ -185,7 +223,6 @@ The entries below did not have an exact basename match in `assets/locations/back
 - [ ] `Film_EditSuite`
 - [ ] `Film_Theater`
 - [ ] `Grind_Backroom`
-- [ ] `gym`
 - [ ] `Gym`
 - [ ] `Gym_Staff_Room`
 - [ ] `Hollis_Art_Supply`
@@ -215,7 +252,6 @@ The entries below did not have an exact basename match in `assets/locations/back
 - [ ] `Secondhand_Sundays`
 - [ ] `Softball_Diamond`
 - [ ] `Student_Center`
-- [ ] `studentcenter`
 - [ ] `Student_Union_Party`
 - [ ] `Tattoo_Parlor`
 - [ ] `Tennis_Courts`
@@ -239,7 +275,11 @@ The entries below did not have an exact basename match in `assets/locations/back
 - [ ] `Sophia_Car`
 - [ ] `St_Barts_Villa`
 - [ ] `Test_Center`
-- [ ] `Town_Overlook`\n\n---\n\n## Existing Backgrounds Not Represented by a Legacy Checklist Key
+- [ ] `Town_Overlook`\n\n
+
+---
+
+## Existing Backgrounds Not Represented by a Legacy Checklist Key
 
 The following files exist in `assets/locations/backgrounds/` but are not among the legacy checklist keys. They are grouped by what the current SCL source says about them. A checked box here means **the file exists in P6 only**; it does not guarantee that the game currently displays it.
 
@@ -333,9 +373,9 @@ These are not standalone location keys. Five are explicitly referenced by `Story
 - [x] `Ava_Room.jpeg`
 - [x] `Brandi_Room.jpeg`
 - [x] `Cherry_Room.jpeg`
-- [x] `Omega_Phi_MiaRoom_campaign.jpeg`
 - [x] `North_Hall_Lot_winter.jpg`
 - [x] `North_Hall_winter.jpg`
+- [x] `Omega_Phi_MiaRoom_campaign.jpeg`
 
 ### Other filenames requiring triage (5)
 
@@ -350,4 +390,16 @@ These do not appear as keys in the current SCL location index or as standalone e
 - `Kenzie-Apartment.jpg` may be a hyphen/underscore mismatch for the current key `Kenzie_Apartment`.
 - `dorm_room.jpg` may be an old casing/alias for `Dorm_Room`; the current game maps `Dorm_Room` to `assets/locations/room.jpg`.
 
----\n\n## Cross-repository reconciliation notes (2026-12-15)\n\n- P6 background image files: **86**.\n- Exact matches to legacy checklist keys: **2** (`Christy_Apartment`, `Codi_House`).\n- Legacy pending entries checked against current SCL source: **208** are current registered keys; **8** are shared-image keys; **200** have their own prompt and `art: none`.\n- Legacy entries not found in the current SCL location index: **2** (`Kaitlin_Apartment`, `Jennie_Apartment`).\n- Of the 86 P6 background files, **74** basenames match entries in SCL's art reference: **11** are marked `art: yes`, while **63** are marked `art: none` despite the files existing. The 63 are not currently mapped in `StoryInit`; they are present assets but not confirmed as game-integrated.\n- The remaining **12** filenames are not standalone keys in the current art reference: 5 view/variant files referenced by `StoryInit`, 2 seasonal winter variants, and 5 filenames requiring triage.\n- `StoryInit` currently maps 11 scene-location keys to files under `assets/locations/backgrounds/`; it also references the four bed-view files and the Mia campaign variant. The 63 existing-but-unmapped files should be audited for intended use before any hookup changes.\n- Sources checked: `newbiedev099/scl/src/shared/locations.md`, `newbiedev099/scl/docs/art/locations.md`, `newbiedev099/scl/src/engine/StoryInit.twee`, and `newbiedev099/p6/assets/locations/backgrounds/` on `main`.\n- This audit updates documentation only. It does not rename assets, change SCL code, or merge this branch.\n
+---
+
+## Cross-repository reconciliation notes (2026-12-15)
+
+- P6 background image files: **86**.
+- Exact matches to legacy checklist keys: **2** (`Christy_Apartment`, `Codi_House`).
+- Legacy pending entries checked against current SCL source: **208** are current registered keys; **8** are shared-image keys; **200** have their own prompt and `art: none`.
+- Legacy entries not found in the current SCL location index: **2** (`Kaitlin_Apartment`, `Jennie_Apartment`).
+- Of the 86 P6 background files, **74** basenames match entries in SCL's art reference: **11** are marked `art: yes`, while **63** are marked `art: none` despite the files existing. The 63 are not currently mapped in `StoryInit`; they are present assets but not confirmed as game-integrated.
+- The remaining **12** filenames are not standalone keys in the current art reference: 5 view/variant files referenced by `StoryInit`, 2 seasonal winter variants, and 5 filenames requiring triage.
+- `StoryInit` currently maps 11 scene-location keys to files under `assets/locations/backgrounds/`; it also references the four bed-view files and the Mia campaign variant. The 63 existing-but-unmapped files should be audited for intended use before any hookup changes.
+- Sources checked: `newbiedev099/scl/src/shared/locations.md`, `newbiedev099/scl/docs/art/locations.md`, `newbiedev099/scl/src/engine/StoryInit.twee`, and `newbiedev099/p6/assets/locations/backgrounds/` on `main`.
+- This audit updates documentation only. It does not rename assets, change SCL code, or merge this branch.
