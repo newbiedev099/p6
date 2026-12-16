@@ -1,6 +1,6 @@
 # Harwick Location Art Checklist
 
-A local, repo-friendly tracker to compare directly against your `assets/locations/` folder. Check off each key (`[x]`) as soon as you save the `.jpg` locally so you never rely solely on chat memory.
+A repo-friendly tracker reconciled against the current contents of `assets/locations/backgrounds/`. A checklist key is marked complete only when a file with the exact same basename (ignoring the image extension) exists in that folder. Similar names and possible aliases are not automatically treated as matches; review them before changing their status.
 
 ---
 
@@ -21,15 +21,19 @@ A local, repo-friendly tracker to compare directly against your `assets/location
 
 ---
 
-## Recently Completed (Current Batch)
+## Verified Existing Backgrounds (Exact Key Matches)
+
+These checklist keys have an exact matching image basename in `assets/locations/backgrounds/`:
 - [x] `Christy_Apartment`
 - [x] `Codi_House`
-- [x] `Kaitlin_Apartment`
-- [x] `Jennie_Apartment`
+
+The previous completed list included `Kaitlin_Apartment` and `Jennie_Apartment`, but neither has an exact matching file in the backgrounds folder. They remain unchecked below until their assets are located or their filenames are reconciled.
 
 ---
 
-## Pending Locations
+## Pending Locations (No Exact Filename Match)
+
+The entries below did not have an exact basename match in `assets/locations/backgrounds/` at the time of this audit. Some may have differently named equivalents; do not assume they are missing without checking the game's location references.
 
 ### South Hall
 - [ ] `South_Hall`
@@ -254,3 +258,105 @@ A local, repo-friendly tracker to compare directly against your `assets/location
 - [ ] `St_Barts_Villa`
 - [ ] `Test_Center`
 - [ ] `Town_Overlook`
+
+---
+
+## Existing Backgrounds Not Represented by a Checklist Key
+
+The following image files exist in `assets/locations/backgrounds/` but their basenames do not appear among the location keys above. They are recorded here so existing art is not overlooked. Keep the original filename, including its extension, when referring to these assets.
+
+- [x] `Abella_Apartment.jpg`
+- [x] `Abella_Room.jpg`
+- [x] `Aften_Room.jpg`
+- [x] `Angel_Apartment.jpeg`
+- [x] `Angel_Room.jpeg`
+- [x] `Anya_Room.jpg`
+- [x] `Arabelle_Apartment.jpeg`
+- [x] `Aria_Room.jpg`
+- [x] `Ariana_Room.jpg`
+- [x] `Asa_Apartment.jpeg`
+- [x] `Autumn_Apartment.jpg`
+- [x] `Ava_House.jpeg`
+- [x] `Ava_Room.jpeg`
+- [x] `Belle_Room.jpg`
+- [x] `Brandi_House.jpeg`
+- [x] `Brandi_Room.jpeg`
+- [x] `Cadey_Room.jpg`
+- [x] `Caprice_Room.jpg`
+- [x] `Cassandra_Apartment.jpeg`
+- [x] `Cecilia_Room.jpg`
+- [x] `Chanell_Room.jpg`
+- [x] `Cherry_Apartment.jpeg`
+- [x] `Cherry_Room.jpeg`
+- [x] `Chloe_Room.jpg`
+- [x] `Clara_Room.jpg`
+- [x] `Dakota_Room.jpg`
+- [x] `Dorm_Hallway.jpg`
+- [x] `Dorm_Laundry.jpg`
+- [x] `Dorm_Lobby.jpg`
+- [x] `Dorm_Lounge.jpg`
+- [x] `Eliza_Room.jpg`
+- [x] `Elly_Room.jpg`
+- [x] `Eva_Room.jpg`
+- [x] `Frat_House.jpeg`
+- [x] `Gabby_Apartment.jpg`
+- [x] `Gal_Room.jpg`
+- [x] `Gina_Room.jpg`
+- [x] `Greek_Row.jpg`
+- [x] `Hailey_Room.jpg`
+- [x] `Holly_Room.jpg`
+- [x] `Indica_Apartment.jpg`
+- [x] `Jewel_Room.jpg`
+- [x] `Karlee_Room.jpg`
+- [x] `Kayley_Room.jpg`
+- [x] `Kenzie-Apartment.jpg`
+- [x] `Kimmy_Room.jpg`
+- [x] `Kira_Room.jpg`
+- [x] `Leana_Room.jpg`
+- [x] `Lila_Room.jpg`
+- [x] `Lily_Room.jpg`
+- [x] `Liya_Room.jpg`
+- [x] `Lucy_Room.jpg`
+- [x] `Natalie_Room.jpg`
+- [x] `Nekane_Apartment.jpg`
+- [x] `Nia_Room.jpg`
+- [x] `Nika_Room.jpg`
+- [x] `Nina_Room.jpg`
+- [x] `North_Hall.jpg`
+- [x] `North_Hall_304.jpg`
+- [x] `North_Hall_Lot.jpg`
+- [x] `North_Hall_Lot_winter.jpg`
+- [x] `North_Hall_Roof.jpg`
+- [x] `North_Hall_Stairwell.jpg`
+- [x] `North_Hall_winter.jpg`
+- [x] `Olive_Apartment.jpg`
+- [x] `Omega_Phi_Main.jpg`
+- [x] `Omega_Phi_MiaRoom.jpeg`
+- [x] `Omega_Phi_MiaRoom_campaign.jpeg`
+- [x] `Omega_Phi_SkyeRoom.jpg`
+- [x] `Paige_Room.jpg`
+- [x] `Rae_Apartment.jpg`
+- [x] `Rissa_Room.jpg`
+- [x] `Roxie_Room.jpg`
+- [x] `Scarlett_Room.jpg`
+- [x] `Shrooms_Room.jpg`
+- [x] `Sirena_Apartment.jpg`
+- [x] `Sirena_Balcony.jpg`
+- [x] `South_Hall_104.jpg`
+- [x] `Stoya_Room.jpg`
+- [x] `Theta_House.jpg`
+- [x] `Tristan_Room.jpg`
+- [x] `Willow_Room.jpg`
+- [x] `Yasmina_Apartment.jpg`
+- [x] `dorm_room.jpg`
+
+---
+
+## Reconciliation Notes
+
+- Audit source: `assets/locations/backgrounds/` on `main` at the time this checklist was reconciled.
+- Image files found: **86**.
+- Exact matches to checklist keys: **2**.
+- Existing image files not represented by a checklist key: **84**.
+- Checklist keys without an exact filename match: **210**.
+- This is a filename inventory, not proof that every unmatched key needs new artwork. Check `locations.md` and the game's location references for aliases, alternate naming, shared backgrounds, and unused assets before generating anything.
