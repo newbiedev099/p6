@@ -378,7 +378,7 @@ These are not standalone location keys. Five are explicitly referenced by `Story
 - [x] `North_Hall_winter.jpg`
 - [x] `Omega_Phi_MiaRoom_campaign.jpeg`
 
-### Other filenames requiring triage (5)
+### Other filenames requiring triage (4)
 
 These do not appear as keys in the current SCL location index or as standalone entries in the art reference. Do not rename or count them as a match without checking their intended use.
 
