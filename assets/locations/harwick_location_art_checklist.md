@@ -27,7 +27,14 @@ These checklist keys have an exact matching image basename in `assets/locations/
 - [x] `Christy_Apartment`
 - [x] `Codi_House`
 
-The previous completed list included `Kaitlin_Apartment` and `Jennie_Apartment`, but neither has an exact matching file in the backgrounds folder. They remain unchecked below until their assets are located or their filenames are reconciled.
+The previous completed list also included `Kaitlin_Apartment` and `Jennie_Apartment`, but neither has an exact matching file in the backgrounds folder. They are listed separately below for follow-up.
+
+---
+
+## Previously Marked Complete but Not Found
+
+- [ ] `Kaitlin_Apartment`
+- [ ] `Jennie_Apartment`
 
 ---
 
