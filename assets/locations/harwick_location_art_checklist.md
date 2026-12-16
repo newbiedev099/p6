@@ -52,6 +52,14 @@ SCL's `docs/art/locations.md` explicitly marks these keys as reusing another loc
 
 These eight keys were removed from the unique-art pending list below. Some still need a hookup or an explicit decision about a blank HUD background, but they do not call for eight separate generations.
 
+
+## Generation complete; awaiting P6 upload
+
+- [x] `Campus_Quad` — generation completed outside the repository; upload the approved `Campus_Quad.jpg` to `assets/locations/backgrounds/` when available. It remains absent from the P6 backgrounds folder until that upload.
+- [x] `North_Hall_winter.jpg` — existing seasonal variant.
+- [x] `North_Hall_Lot_winter.jpg` — existing seasonal variant.
+
+
 ---
 
 ## Pending Locations (No Exact Filename Match; Unique Art Needed)
@@ -126,7 +134,6 @@ The entries below did not have an exact basename match in `assets/locations/back
 - [ ] `Brandi_Office`
 - [ ] `Campus_Courtyard`
 - [ ] `Campus_Fountain`
-- [ ] `Campus_Quad`
 - [ ] `Campus_Rooftop`
 - [ ] `Campus_Street`
 - [ ] `Campus_Walkway`
