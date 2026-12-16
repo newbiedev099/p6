@@ -1,6 +1,6 @@
 # Harwick Location Art Checklist
 
-A repo-friendly tracker reconciled against P6's `assets/locations/backgrounds/` and the current SCL game source. Exact filename matches are recorded separately from shared-image keys, existing-but-unhooked files, and possible aliases. A checked box means the named file exists; it does not by itself mean the game displays it.
+A repo-friendly tracker reconciled against P6's `assets/locations/backgrounds/` and the current SCL game source. Exact filename matches are recorded separately from shared-image keys and existing-but-unhooked files. A checked box means the named file exists; it does not by itself mean the game displays it.
 
 ---
 
@@ -26,6 +26,7 @@ A repo-friendly tracker reconciled against P6's `assets/locations/backgrounds/` 
 These checklist keys have an exact matching image basename in `assets/locations/backgrounds/`:
 - [x] `Christy_Apartment`
 - [x] `Codi_House`
+- [x] `Kenzie_Apartment`
 
 ---
 
@@ -382,13 +383,11 @@ These are not standalone location keys. Five are explicitly referenced by `Story
 These do not appear as keys in the current SCL location index or as standalone entries in the art reference. Do not rename or count them as a match without checking their intended use.
 
 - [x] `Chanell_Room.jpg`
-- [x] `Kenzie-Apartment.jpg`
 - [x] `Rae_Apartment.jpg`
 - [x] `Rissa_Room.jpg`
 - [x] `dorm_room.jpg`
 
-- `Kenzie-Apartment.jpg` may be a hyphen/underscore mismatch for the current key `Kenzie_Apartment`.
-- `dorm_room.jpg` may be an old casing/alias for `Dorm_Room`; the current game maps `Dorm_Room` to `assets/locations/room.jpg`.
+- `dorm_room.jpg` is an unused image, not the player's room background. The current game maps `Dorm_Room` and the `room` HUD key to `North_Hall_304.jpg`.
 
 ---
 
@@ -398,8 +397,8 @@ These do not appear as keys in the current SCL location index or as standalone e
 - Exact matches to legacy checklist keys: **2** (`Christy_Apartment`, `Codi_House`).
 - Legacy pending entries checked against current SCL source: **208** are current registered keys; **8** are shared-image keys; **200** have their own prompt and `art: none`.
 - Legacy entries not found in the current SCL location index: **2** (`Kaitlin_Apartment`, `Jennie_Apartment`).
-- Of the 86 P6 background files, **74** basenames match entries in SCL's art reference: **11** are marked `art: yes`, while **63** are marked `art: none` despite the files existing. The 63 are not currently mapped in `StoryInit`; they are present assets but not confirmed as game-integrated.
-- The remaining **12** filenames are not standalone keys in the current art reference: 5 view/variant files referenced by `StoryInit`, 2 seasonal winter variants, and 5 filenames requiring triage.
+- Of the 86 P6 background files, **75** basenames match entries in SCL's art reference: **12** are marked `art: yes`, while **63** are marked `art: none` despite the files existing. The 63 are not currently mapped in `StoryInit`; they are present assets but not confirmed as game-integrated.
+- The remaining **12** filenames are not standalone keys in the current art reference: 5 view/variant files referenced by `StoryInit`, 2 seasonal winter variants, and 4 filenames requiring triage.
 - `StoryInit` currently maps 11 scene-location keys to files under `assets/locations/backgrounds/`; it also references the four bed-view files and the Mia campaign variant. The 63 existing-but-unmapped files should be audited for intended use before any hookup changes.
 - Sources checked: `newbiedev099/scl/src/shared/locations.md`, `newbiedev099/scl/docs/art/locations.md`, `newbiedev099/scl/src/engine/StoryInit.twee`, and `newbiedev099/p6/assets/locations/backgrounds/` on `main`.
-- This audit updates documentation only. It does not rename assets, change SCL code, or merge this branch.
+- The Kenzie filename is now normalized to `Kenzie_Apartment.jpg`; SCL hooks it up to `Kenzie_Apartment`. The player's room keys use `North_Hall_304.jpg`. No branch has been merged.
