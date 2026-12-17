@@ -53,6 +53,8 @@ These eight keys were removed from the unique-art pending list below. Some still
 
 ## Generation complete; awaiting P6 upload
 
+- [x] `Campus_Fountain` — generation completed outside the repository; upload `Campus_Fountain.jpg` to `assets/locations/backgrounds/` when available.
+
 - [x] `Gym` — generation completed outside the repository; upload `Gym.jpg` to `assets/locations/backgrounds/` when available.
 
 - [x] `Cafeteria` — generation completed outside the repository; upload `Cafeteria.jpg` to `assets/locations/backgrounds/` when available.
@@ -188,7 +190,6 @@ The entries below did not have an exact basename match in `assets/locations/back
 - [ ] `Art_Gallery`
 - [ ] `Art_Studio`
 - [ ] `Auditorium`
-- [ ] `Campus_Fountain`
 - [ ] `Chapel`
 - [ ] `Chapel_Rear`
 - [ ] `Chem_Research_Lab`
