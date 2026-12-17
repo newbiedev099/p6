@@ -53,6 +53,8 @@ These eight keys were removed from the unique-art pending list below. Some still
 
 ## Generation complete; awaiting P6 upload
 
+- [x] `East_Hall` — generation completed outside the repository; upload `East_Hall.jpg` to `assets/locations/backgrounds/` when available.
+
 - [x] `Campus_Fountain` — generation completed outside the repository; upload `Campus_Fountain.jpg` to `assets/locations/backgrounds/` when available.
 
 - [x] `Gym` — generation completed outside the repository; upload `Gym.jpg` to `assets/locations/backgrounds/` when available.
@@ -142,7 +144,6 @@ The entries below did not have an exact basename match in `assets/locations/back
 - [ ] `West_Lot`
 
 ### East Hall
-- [ ] `East_Hall`
 - [ ] `East_Hall_Kitchen`
 - [ ] `East_Hall_Party`
 
