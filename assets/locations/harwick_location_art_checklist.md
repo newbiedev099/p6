@@ -53,6 +53,8 @@ These eight keys were removed from the unique-art pending list below. Some still
 
 ## Generation complete; awaiting P6 upload
 
+- [x] `South_Hall_Roof` — generation completed outside the repository; upload `South_Hall_Roof.jpg` to `assets/locations/backgrounds/` when available.
+
 - [x] `South_Hall_Common` — generation completed outside the repository; upload `South_Hall_Common.jpg` to `assets/locations/backgrounds/` when available.
 
 - [x] `South_Hall_Hallway` — generation completed outside the repository; upload `South_Hall_Hallway.jpg` to `assets/locations/backgrounds/` when available.
@@ -121,7 +123,6 @@ The entries below are current SCL location keys. All 200 appear in `src/shared/l
 The entries below did not have an exact basename match in `assets/locations/backgrounds/` at the time of this audit. Some may have differently named equivalents; do not assume they are missing without checking the game's location references.
 
 ### South Hall
-- [ ] `South_Hall_Roof`
 
 ### West Hall
 - [ ] `West_Hall`
