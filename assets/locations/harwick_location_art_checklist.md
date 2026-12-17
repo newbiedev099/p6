@@ -53,6 +53,8 @@ These eight keys were removed from the unique-art pending list below. Some still
 
 ## Generation complete; awaiting P6 upload
 
+- [x] `Student_Center` — generation completed outside the repository; upload `Student_Center.jpg` to `assets/locations/backgrounds/` when available.
+
 - [x] `West_Hall_winter` — generation completed outside the repository; upload `West_Hall_winter.jpg` to `assets/locations/backgrounds/` when available.
 
 - [x] `West_Hall` — generation completed outside the repository; upload `West_Hall.jpg` to `assets/locations/backgrounds/` when available.
@@ -288,7 +290,6 @@ The entries below did not have an exact basename match in `assets/locations/back
 - [ ] `Rec_Spin_Studio`
 - [ ] `Secondhand_Sundays`
 - [ ] `Softball_Diamond`
-- [ ] `Student_Center`
 - [ ] `Student_Union_Party`
 - [ ] `Tattoo_Parlor`
 - [ ] `Tennis_Courts`
