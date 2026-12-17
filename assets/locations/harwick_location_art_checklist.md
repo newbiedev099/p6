@@ -55,6 +55,8 @@ These eight keys were removed from the unique-art pending list below. Some still
 
 ## Generation complete; awaiting P6 upload
 
+- [x] `Anissa_Office` — generation completed outside the repository; upload `Anissa_Office.jpg` to `assets/locations/backgrounds/` when available.
+
 - [x] `Writing_Center` — generation completed outside the repository; upload `Writing_Center.jpg` to `assets/locations/backgrounds/` when available.
 
 - [x] `Debate_Room` — generation completed outside the repository; upload `Debate_Room.jpg` to `assets/locations/backgrounds/` when available.
@@ -150,7 +152,6 @@ The entries below did not have an exact basename match in `assets/locations/back
 - [ ] `Admin_Lot`
 - [ ] `Admin_Office_Penny`
 - [ ] `Admin_Steps`
-- [ ] `Anissa_Office`
 - [ ] `Arboretum`
 - [ ] `Art_Alley`
 - [ ] `Art_Building`
