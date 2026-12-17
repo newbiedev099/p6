@@ -32,7 +32,6 @@ These checklist keys have an exact matching image basename in `assets/locations/
 
 ## Legacy checklist entries previously marked complete but not found in the current SCL location index
 
-- [ ] `Kaitlin_Apartment`
 - [ ] `Jennie_Apartment`
 
 Neither key appears in the current `src/shared/locations.md` or `docs/art/locations.md`, and neither has a matching background file. Treat these as legacy/retired candidates, not current art requests, until their intended replacement is confirmed.
@@ -54,6 +53,8 @@ These eight keys were removed from the unique-art pending list below. Some still
 
 
 ## Generation complete; awaiting P6 upload
+
+- [x] `Kaitlin_Apartment` — generation completed outside the repository; upload `Kaitlin_Apartment.jpg` to `assets/locations/backgrounds/` when available.
 
 - [x] `Admin_Office_Penny` — generation completed outside the repository; upload `Admin_Office_Penny.jpg` to `assets/locations/backgrounds/` when available.
 
