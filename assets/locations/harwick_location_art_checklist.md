@@ -55,6 +55,8 @@ These eight keys were removed from the unique-art pending list below. Some still
 
 ## Generation complete; awaiting P6 upload
 
+- [x] `Graduation_Lawn` — generation completed outside the repository; upload `Graduation_Lawn.jpg` to `assets/locations/backgrounds/` when available.
+
 - [x] `Campus_Walkway` — generation completed outside the repository; upload `Campus_Walkway.jpg` to `assets/locations/backgrounds/` when available.
 - [x] `Main_Gates` and `Main_Gates_winter` — both seasonal generations completed outside the repository; upload `Main_Gates.jpg` and `Main_Gates_winter.jpg` to `assets/locations/backgrounds/` when available.
 - [x] `Gate_Park` — generation completed outside the repository; upload `Gate_Park.jpg` to `assets/locations/backgrounds/` when available.
@@ -154,7 +156,7 @@ The entries below did not have an exact basename match in `assets/locations/back
 - [ ] `GameTheory_Class`
 - [ ] `Golf_Clubhouse`
 - [ ] `Golf_Course`
-- [ ] `Graduation_Lawn`
+
 - [ ] `Greenhouse`
 - [ ] `Hargrove_Office`
 - [ ] `Hartley_Alley`
