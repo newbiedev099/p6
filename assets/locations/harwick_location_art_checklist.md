@@ -55,6 +55,8 @@ These eight keys were removed from the unique-art pending list below. Some still
 
 ## Generation complete; awaiting P6 upload
 
+- [x] `Classroom` — generation completed outside the repository; upload `Classroom.jpg` to `assets/locations/backgrounds/` when available.
+
 - [x] `Hartley_Alley` and `Hartley_Alley_winter` — both seasonal generations completed outside the repository; upload `Hartley_Alley.jpg` and `Hartley_Alley_winter.jpg` to `assets/locations/backgrounds/` when available.
 
 - [x] `Greenhouse` and `Greenhouse_winter` — both seasonal generations completed outside the repository; upload `Greenhouse.jpg` and `Greenhouse_winter.jpg` to `assets/locations/backgrounds/` when available.
@@ -150,7 +152,6 @@ The entries below did not have an exact basename match in `assets/locations/back
 - [ ] `Chem_Research_Lab`
 - [ ] `Chemistry_Lab`
 - [ ] `Chemistry_Stockroom`
-- [ ] `Classroom`
 - [ ] `Debate_Room`
 - [ ] `Deans_Office`
 - [ ] `Engineering_Test_Cell`
