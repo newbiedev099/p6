@@ -55,6 +55,7 @@ These eight keys were removed from the unique-art pending list below. Some still
 
 ## Generation complete; awaiting P6 upload
 
+- [x] `Campus_Street` — generation completed outside the repository; upload `Campus_Street.jpg` to `assets/locations/backgrounds/` when available.
 - [x] `Campus_Quad` — generation completed outside the repository; upload the approved `Campus_Quad.jpg` to `assets/locations/backgrounds/` when available. It remains absent from the P6 backgrounds folder until that upload.
 - [x] `Campus_Courtyard` and `Campus_Courtyard_winter` — both seasonal generations completed outside the repository; upload `Campus_Courtyard.jpg` and `Campus_Courtyard_winter.jpg` to `assets/locations/backgrounds/` when available.
 - [x] `Campus_Rooftop` — generation completed outside the repository; upload `Campus_Rooftop.jpg` to `assets/locations/backgrounds/` when available.
@@ -135,7 +136,6 @@ The entries below did not have an exact basename match in `assets/locations/back
 - [ ] `Auditorium`
 - [ ] `Brandi_Office`
 - [ ] `Campus_Fountain`
-- [ ] `Campus_Street`
 - [ ] `Campus_Walkway`
 - [ ] `Chapel`
 - [ ] `Chapel_Rear`
