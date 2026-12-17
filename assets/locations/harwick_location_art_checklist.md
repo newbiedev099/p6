@@ -53,6 +53,8 @@ These eight keys were removed from the unique-art pending list below. Some still
 
 ## Generation complete; awaiting P6 upload
 
+- [x] `South_Hall_Hallway` — generation completed outside the repository; upload `South_Hall_Hallway.jpg` to `assets/locations/backgrounds/` when available.
+
 - [x] `South_Hall` — generation completed outside the repository; upload `South_Hall.jpg` to `assets/locations/backgrounds/` when available.
 
 - [x] `Jennie_Apartment` — generation completed outside the repository; upload `Jennie_Apartment.jpg` to `assets/locations/backgrounds/` when available.
@@ -118,7 +120,6 @@ The entries below did not have an exact basename match in `assets/locations/back
 
 ### South Hall
 - [ ] `South_Hall_Common`
-- [ ] `South_Hall_Hallway`
 - [ ] `South_Hall_Roof`
 
 ### West Hall
