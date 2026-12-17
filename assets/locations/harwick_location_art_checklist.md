@@ -55,6 +55,8 @@ These eight keys were removed from the unique-art pending list below. Some still
 
 ## Generation complete; awaiting P6 upload
 
+- [x] `Hargrove_Office` — generation completed outside the repository; upload `Hargrove_Office.jpg` to `assets/locations/backgrounds/` when available.
+
 - [x] `Brandi_Office` — generation completed outside the repository; upload `Brandi_Office.jpg` to `assets/locations/backgrounds/` when available.
 
 - [x] `Anissa_Office` — generation completed outside the repository; upload `Anissa_Office.jpg` to `assets/locations/backgrounds/` when available.
@@ -175,7 +177,6 @@ The entries below did not have an exact basename match in `assets/locations/back
 - [ ] `Golf_Course`
 
 
-- [ ] `Hargrove_Office`
 - [ ] `Hartley_Corridor`
 - [ ] `Hartley_TA_Office`
 - [ ] `Health_Sciences`
