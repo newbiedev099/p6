@@ -55,6 +55,8 @@ These eight keys were removed from the unique-art pending list below. Some still
 
 ## Generation complete; awaiting P6 upload
 
+- [x] `Writing_Center` — generation completed outside the repository; upload `Writing_Center.jpg` to `assets/locations/backgrounds/` when available.
+
 - [x] `Debate_Room` — generation completed outside the repository; upload `Debate_Room.jpg` to `assets/locations/backgrounds/` when available.
 
 - [x] `French_Class` — generation completed outside the repository; upload `French_Class.jpg` to `assets/locations/backgrounds/` when available.
@@ -200,7 +202,6 @@ The entries below did not have an exact basename match in `assets/locations/back
 - [ ] `Sophia_Office`
 - [ ] `TA_Office`
 - [ ] `Theater_GreenRoom`
-- [ ] `Writing_Center`
 
 ### Library, Student Center, Rec Center & Town
 - [ ] `Arena`
