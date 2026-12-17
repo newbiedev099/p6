@@ -53,6 +53,8 @@ These eight keys were removed from the unique-art pending list below. Some still
 
 ## Generation complete; awaiting P6 upload
 
+- [x] `Library` — generation completed outside the repository; upload `Library.jpg` to `assets/locations/backgrounds/` when available.
+
 - [x] `Student_Center` — generation completed outside the repository; upload `Student_Center.jpg` to `assets/locations/backgrounds/` when available.
 
 - [x] `West_Hall_winter` — generation completed outside the repository; upload `West_Hall_winter.jpg` to `assets/locations/backgrounds/` when available.
@@ -266,7 +268,6 @@ The entries below did not have an exact basename match in `assets/locations/back
 - [ ] `Gym_Staff_Room`
 - [ ] `Hollis_Art_Supply`
 - [ ] `Hooters`
-- [ ] `Library`
 - [ ] `Library_Archive`
 - [ ] `Library_Basement`
 - [ ] `Library_Carrels`
