@@ -55,6 +55,8 @@ These eight keys were removed from the unique-art pending list below. Some still
 
 ## Generation complete; awaiting P6 upload
 
+- [x] `Hartley_Alley` and `Hartley_Alley_winter` — both seasonal generations completed outside the repository; upload `Hartley_Alley.jpg` and `Hartley_Alley_winter.jpg` to `assets/locations/backgrounds/` when available.
+
 - [x] `Greenhouse` and `Greenhouse_winter` — both seasonal generations completed outside the repository; upload `Greenhouse.jpg` and `Greenhouse_winter.jpg` to `assets/locations/backgrounds/` when available.
 
 - [x] `Graduation_Lawn` — generation completed outside the repository; upload `Graduation_Lawn.jpg` to `assets/locations/backgrounds/` when available.
@@ -161,7 +163,6 @@ The entries below did not have an exact basename match in `assets/locations/back
 
 
 - [ ] `Hargrove_Office`
-- [ ] `Hartley_Alley`
 - [ ] `Hartley_Corridor`
 - [ ] `Hartley_TA_Office`
 - [ ] `Health_Sciences`
