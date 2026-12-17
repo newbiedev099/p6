@@ -55,6 +55,8 @@ These eight keys were removed from the unique-art pending list below. Some still
 
 ## Generation complete; awaiting P6 upload
 
+- [x] `History_Seminar` — generation completed outside the repository; upload `History_Seminar.jpg` to `assets/locations/backgrounds/` when available.
+
 - [x] `History_Class` — generation completed outside the repository; upload `History_Class.jpg` to `assets/locations/backgrounds/` when available.
 
 - [x] `Lecture_Hall` — generation completed outside the repository; upload `Lecture_Hall.jpg` to `assets/locations/backgrounds/` when available.
@@ -173,7 +175,6 @@ The entries below did not have an exact basename match in `assets/locations/back
 - [ ] `Health_Sciences`
 - [ ] `Health_Sciences_Lobby`
 - [ ] `Health_Sciences_Roof`
-- [ ] `History_Seminar`
 - [ ] `Involvement_Fair`
 - [ ] `Kara_Office`
 - [ ] `Language_Lab`
