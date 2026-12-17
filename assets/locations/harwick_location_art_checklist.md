@@ -57,6 +57,7 @@ These eight keys were removed from the unique-art pending list below. Some still
 
 - [x] `Campus_Walkway` — generation completed outside the repository; upload `Campus_Walkway.jpg` to `assets/locations/backgrounds/` when available.
 - [x] `Main_Gates` and `Main_Gates_winter` — both seasonal generations completed outside the repository; upload `Main_Gates.jpg` and `Main_Gates_winter.jpg` to `assets/locations/backgrounds/` when available.
+- [x] `Gate_Park` — generation completed outside the repository; upload `Gate_Park.jpg` to `assets/locations/backgrounds/` when available.
 - [x] `Campus_Street` — generation completed outside the repository; upload `Campus_Street.jpg` to `assets/locations/backgrounds/` when available.
 - [x] `Campus_Quad` — generation completed outside the repository; upload the approved `Campus_Quad.jpg` to `assets/locations/backgrounds/` when available. It remains absent from the P6 backgrounds folder until that upload.
 - [x] `Campus_Courtyard` and `Campus_Courtyard_winter` — both seasonal generations completed outside the repository; upload `Campus_Courtyard.jpg` and `Campus_Courtyard_winter.jpg` to `assets/locations/backgrounds/` when available.
@@ -151,7 +152,6 @@ The entries below did not have an exact basename match in `assets/locations/back
 - [ ] `Faculty_Lot`
 - [ ] `French_Class`
 - [ ] `GameTheory_Class`
-- [ ] `Gate_Park`
 - [ ] `Golf_Clubhouse`
 - [ ] `Golf_Course`
 - [ ] `Graduation_Lawn`
