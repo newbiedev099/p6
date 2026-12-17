@@ -53,6 +53,8 @@ These eight keys were removed from the unique-art pending list below. Some still
 
 ## Generation complete; awaiting P6 upload
 
+- [x] `Cafeteria` — generation completed outside the repository; upload `Cafeteria.jpg` to `assets/locations/backgrounds/` when available.
+
 - [x] `Library` — generation completed outside the repository; upload `Library.jpg` to `assets/locations/backgrounds/` when available.
 
 - [x] `Student_Center` — generation completed outside the repository; upload `Student_Center.jpg` to `assets/locations/backgrounds/` when available.
