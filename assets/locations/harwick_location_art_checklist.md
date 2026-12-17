@@ -55,6 +55,8 @@ These eight keys were removed from the unique-art pending list below. Some still
 
 ## Generation complete; awaiting P6 upload
 
+- [x] `Admin_Office_Penny` — generation completed outside the repository; upload `Admin_Office_Penny.jpg` to `assets/locations/backgrounds/` when available.
+
 - [x] `TA_Office` — generation completed outside the repository; upload `TA_Office.jpg` to `assets/locations/backgrounds/` when available.
 
 - [x] `Lexi_Office` — generation completed outside the repository; upload `Lexi_Office.jpg` to `assets/locations/backgrounds/` when available.
@@ -162,7 +164,6 @@ The entries below did not have an exact basename match in `assets/locations/back
 ### Campus Grounds, Admin & Classes
 - [ ] `Admin_Building`
 - [ ] `Admin_Lot`
-- [ ] `Admin_Office_Penny`
 - [ ] `Admin_Steps`
 - [ ] `Arboretum`
 - [ ] `Art_Alley`
