@@ -55,6 +55,8 @@ These eight keys were removed from the unique-art pending list below. Some still
 
 ## Generation complete; awaiting P6 upload
 
+- [x] `Debate_Room` — generation completed outside the repository; upload `Debate_Room.jpg` to `assets/locations/backgrounds/` when available.
+
 - [x] `French_Class` — generation completed outside the repository; upload `French_Class.jpg` to `assets/locations/backgrounds/` when available.
 
 - [x] `History_Seminar` — generation completed outside the repository; upload `History_Seminar.jpg` to `assets/locations/backgrounds/` when available.
@@ -160,7 +162,6 @@ The entries below did not have an exact basename match in `assets/locations/back
 - [ ] `Chem_Research_Lab`
 - [ ] `Chemistry_Lab`
 - [ ] `Chemistry_Stockroom`
-- [ ] `Debate_Room`
 - [ ] `Deans_Office`
 - [ ] `Engineering_Test_Cell`
 - [ ] `English_Department`
