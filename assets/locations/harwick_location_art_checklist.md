@@ -55,6 +55,8 @@ These eight keys were removed from the unique-art pending list below. Some still
 
 ## Generation complete; awaiting P6 upload
 
+- [x] `Lecture_Hall` — generation completed outside the repository; upload `Lecture_Hall.jpg` to `assets/locations/backgrounds/` when available.
+
 - [x] `Classroom` — generation completed outside the repository; upload `Classroom.jpg` to `assets/locations/backgrounds/` when available.
 
 - [x] `Hartley_Alley` and `Hartley_Alley_winter` — both seasonal generations completed outside the repository; upload `Hartley_Alley.jpg` and `Hartley_Alley_winter.jpg` to `assets/locations/backgrounds/` when available.
@@ -174,7 +176,6 @@ The entries below did not have an exact basename match in `assets/locations/back
 - [ ] `Involvement_Fair`
 - [ ] `Kara_Office`
 - [ ] `Language_Lab`
-- [ ] `Lecture_Hall`
 - [ ] `Lexi_Office`
 - [ ] `Lot_C`
 - [ ] `Music_Building`
