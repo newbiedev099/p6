@@ -53,6 +53,8 @@ These eight keys were removed from the unique-art pending list below. Some still
 
 ## Generation complete; awaiting P6 upload
 
+- [x] `Athletic_Center_Corridor` — generation completed outside the repository; upload `Athletic_Center_Corridor.jpg` to `assets/locations/backgrounds/` when available.
+
 - [x] `Rec_Pool` — generation completed outside the repository; upload `Rec_Pool.jpg` to `assets/locations/backgrounds/` when available.
 
 - [x] `Golf_Course_winter` — generation completed outside the repository; upload `Golf_Course_winter.jpg` to `assets/locations/backgrounds/` when available.
@@ -246,7 +248,6 @@ The entries below did not have an exact basename match in `assets/locations/back
 - [ ] `Arena_LockerRoom`
 - [ ] `Asa_BackRoom`
 - [ ] `Asa_Spa`
-- [ ] `Athletic_Center_Corridor`
 - [ ] `Athletic_Courts`
 - [ ] `Car_Wash`
 - [ ] `Card_Room`
