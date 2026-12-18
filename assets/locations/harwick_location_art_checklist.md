@@ -53,6 +53,8 @@ These eight keys were removed from the unique-art pending list below. Some still
 
 ## Generation complete; awaiting P6 upload
 
+- [x] `Golf_Course_winter` — generation completed outside the repository; upload `Golf_Course_winter.jpg` to `assets/locations/backgrounds/` when available.
+
 - [x] `Omega_Phi_Pool_winter` — generation completed outside the repository; upload `Omega_Phi_Pool_winter.jpg` to `assets/locations/backgrounds/` when available.
 
 - [x] `Omega_Phi_Pool` — generation completed outside the repository; upload `Omega_Phi_Pool.jpg` to `assets/locations/backgrounds/` when available.
