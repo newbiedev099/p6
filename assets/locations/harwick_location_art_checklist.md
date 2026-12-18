@@ -53,6 +53,8 @@ These eight keys were removed from the unique-art pending list below. Some still
 
 ## Generation complete; awaiting P6 upload
 
+- [x] `Rec_Fields` — generation completed outside the repository; upload `Rec_Fields.jpg` to `assets/locations/backgrounds/` when available.
+
 - [x] `Tennis_Courts` — generation completed outside the repository; upload `Tennis_Courts.jpg` to `assets/locations/backgrounds/` when available.
 
 - [x] `Athletic_Courts` — generation completed outside the repository; upload `Athletic_Courts.jpg` to `assets/locations/backgrounds/` when available.
@@ -305,7 +307,6 @@ The entries below did not have an exact basename match in `assets/locations/back
 - [ ] `Radio_Station`
 - [ ] `Rec_Center_Entrance`
 - [ ] `Rec_Center_Lot`
-- [ ] `Rec_Fields`
 - [ ] `Rec_Spin_Studio`
 - [ ] `Secondhand_Sundays`
 - [ ] `Softball_Diamond`
