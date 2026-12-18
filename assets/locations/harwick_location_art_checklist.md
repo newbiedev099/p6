@@ -53,6 +53,8 @@ These eight keys were removed from the unique-art pending list below. Some still
 
 ## Generation complete; awaiting P6 upload
 
+- [x] `Arena` — generation completed outside the repository; upload `Arena.jpg` to `assets/locations/backgrounds/` when available.
+
 - [x] `Softball_Diamond` — generation completed outside the repository; upload `Softball_Diamond.jpg` to `assets/locations/backgrounds/` when available.
 
 - [x] `Rec_Fields` — generation completed outside the repository; upload `Rec_Fields.jpg` to `assets/locations/backgrounds/` when available.
@@ -251,7 +253,6 @@ The entries below did not have an exact basename match in `assets/locations/back
 - [ ] `Theater_GreenRoom`
 
 ### Library, Student Center, Rec Center & Town
-- [ ] `Arena`
 - [ ] `Arena_Floor`
 - [ ] `Arena_LockerRoom`
 - [ ] `Asa_BackRoom`
