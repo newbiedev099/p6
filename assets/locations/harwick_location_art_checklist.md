@@ -53,6 +53,8 @@ These eight keys were removed from the unique-art pending list below. Some still
 
 ## Generation complete; awaiting P6 upload
 
+- [x] `Lexi_Bedroom` — generation completed outside the repository; upload `Lexi_Bedroom.jpg` to `assets/locations/backgrounds/` when available.
+
 - [x] `Kendra_Apartment` — generation completed outside the repository; upload `Kendra_Apartment.jpg` to `assets/locations/backgrounds/` when available.
 
 - [x] `Katrina_Apartment` — generation completed outside the repository; upload `Katrina_Apartment.jpg` to `assets/locations/backgrounds/` when available.
@@ -207,7 +209,6 @@ The entries below did not have an exact basename match in `assets/locations/back
 ### East Hall
 
 ### East Apartments & Off-Campus
-- [ ] `Lexi_Bedroom`
 - [ ] `Lexi_House`
 - [ ] `LinkUp_Date`
 - [ ] `Lisa_House`
