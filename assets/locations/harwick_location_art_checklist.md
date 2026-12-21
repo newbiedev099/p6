@@ -53,6 +53,8 @@ These eight keys were removed from the unique-art pending list below. Some still
 
 ## Generation complete; awaiting P6 upload
 
+- [x] `Cleo_Apartment` — generation completed outside the repository; upload `Cleo_Apartment.jpg` to `assets/locations/backgrounds/` when available.
+
 - [x] `East_Hall_Party` — generation completed outside the repository; upload `East_Hall_Party.jpg` to `assets/locations/backgrounds/` when available.
 
 - [x] `West_Lot` — generation completed outside the repository; upload `West_Lot.jpg` to `assets/locations/backgrounds/` when available.
