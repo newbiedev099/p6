@@ -53,6 +53,8 @@ These eight keys were removed from the unique-art pending list below. Some still
 
 ## Generation complete; awaiting P6 upload
 
+- [x] `Gym_Staff_Room` — generation completed outside the repository; upload `Gym_Staff_Room.jpg` to `assets/locations/backgrounds/` when available.
+
 - [x] `Arena_LockerRoom` — generation completed outside the repository; upload `Arena_LockerRoom.jpg` to `assets/locations/backgrounds/` when available.
 
 - [x] `Arena_Floor` — generation completed outside the repository; upload `Arena_Floor.jpg` to `assets/locations/backgrounds/` when available.
@@ -291,7 +293,6 @@ The entries below did not have an exact basename match in `assets/locations/back
 - [ ] `Film_EditSuite`
 - [ ] `Film_Theater`
 - [ ] `Grind_Backroom`
-- [ ] `Gym_Staff_Room`
 - [ ] `Hollis_Art_Supply`
 - [ ] `Hooters`
 - [ ] `Library_Archive`
