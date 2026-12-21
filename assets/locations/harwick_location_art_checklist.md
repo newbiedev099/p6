@@ -193,7 +193,6 @@ The entries below did not have an exact basename match in `assets/locations/back
 ### East Hall
 
 ### East Apartments & Off-Campus
-- [ ] `Cleo_Apartment` *(skipped earlier)*
 - [ ] `East_Apartments`
 - [ ] `Eden_Apartment`
 - [ ] `Jayden_Apartment`
