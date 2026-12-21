@@ -53,6 +53,8 @@ These eight keys were removed from the unique-art pending list below. Some still
 
 ## Generation complete; awaiting P6 upload
 
+- [x] `Rec_Spin_Studio` — generation completed outside the repository; upload `Rec_Spin_Studio.jpg` to `assets/locations/backgrounds/` when available.
+
 - [x] `Rec_Center_Lot` — generation completed outside the repository; upload `Rec_Center_Lot.jpg` to `assets/locations/backgrounds/` when available.
 
 - [x] `Rec_Center_Entrance` — generation completed outside the repository; upload `Rec_Center_Entrance.jpg` to `assets/locations/backgrounds/` when available.
@@ -315,7 +317,6 @@ The entries below did not have an exact basename match in `assets/locations/back
 - [ ] `Off_Campus_Cafe`
 - [ ] `Off_Campus_Restaurant`
 - [ ] `Radio_Station`
-- [ ] `Rec_Spin_Studio`
 - [ ] `Secondhand_Sundays`
 - [ ] `Student_Union_Party`
 - [ ] `Tattoo_Parlor`
