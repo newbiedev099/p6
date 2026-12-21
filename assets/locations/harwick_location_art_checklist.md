@@ -53,6 +53,8 @@ These eight keys were removed from the unique-art pending list below. Some still
 
 ## Generation complete; awaiting P6 upload
 
+- [x] `Climbing_Wall` — generation completed outside the repository; upload `Climbing_Wall.jpg` to `assets/locations/backgrounds/` when available.
+
 - [x] `Rec_Spin_Studio` — generation completed outside the repository; upload `Rec_Spin_Studio.jpg` to `assets/locations/backgrounds/` when available.
 
 - [x] `Rec_Center_Lot` — generation completed outside the repository; upload `Rec_Center_Lot.jpg` to `assets/locations/backgrounds/` when available.
@@ -270,7 +272,6 @@ The entries below did not have an exact basename match in `assets/locations/back
 - [ ] `Car_Wash`
 - [ ] `Card_Room`
 - [ ] `Cherry_Cab`
-- [ ] `Climbing_Wall`
 - [ ] `Clothing_Store`
 - [ ] `College_Ave`
 - [ ] `Commons_Atrium`
