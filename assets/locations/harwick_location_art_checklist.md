@@ -53,6 +53,8 @@ These eight keys were removed from the unique-art pending list below. Some still
 
 ## Generation complete; awaiting P6 upload
 
+- [x] `Dani_Apartment` — generation completed outside the repository; upload `Dani_Apartment.jpg` to `assets/locations/backgrounds/` when available.
+
 - [x] `Climbing_Wall` — generation completed outside the repository; upload `Climbing_Wall.jpg` to `assets/locations/backgrounds/` when available.
 
 - [x] `Rec_Spin_Studio` — generation completed outside the repository; upload `Rec_Spin_Studio.jpg` to `assets/locations/backgrounds/` when available.
@@ -188,7 +190,6 @@ The entries below did not have an exact basename match in `assets/locations/back
 
 ### East Apartments & Off-Campus
 - [ ] `Cleo_Apartment` *(skipped earlier)*
-- [ ] `Dani_Apartment`
 - [ ] `East_Apartments`
 - [ ] `Eden_Apartment`
 - [ ] `Jayden_Apartment`
