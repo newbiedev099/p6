@@ -53,6 +53,8 @@ These eight keys were removed from the unique-art pending list below. Some still
 
 ## Generation complete; awaiting P6 upload
 
+- [x] `East_Hall_Party` — generation completed outside the repository; upload `East_Hall_Party.jpg` to `assets/locations/backgrounds/` when available.
+
 - [x] `West_Lot` — generation completed outside the repository; upload `West_Lot.jpg` to `assets/locations/backgrounds/` when available.
 
 - [x] `Dani_Apartment` — generation completed outside the repository; upload `Dani_Apartment.jpg` to `assets/locations/backgrounds/` when available.
@@ -187,7 +189,6 @@ The entries below did not have an exact basename match in `assets/locations/back
 ### West Hall
 
 ### East Hall
-- [ ] `East_Hall_Party`
 
 ### East Apartments & Off-Campus
 - [ ] `Cleo_Apartment` *(skipped earlier)*
